@@ -71,11 +71,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://clipcutstudio.co/cloakbrowser/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://clipcutstudio.co/privacy/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
