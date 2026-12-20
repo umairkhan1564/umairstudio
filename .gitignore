@@ -10,5 +10,5 @@ uploader/version.json
 shortify-app/Shortify_Setup.exe
 shortify-app/version.json
 shortify-app/old/
-# team-only, uploaded by scp, never in git
+# uploaded by CloakBrowser release.py (scp), not via git
 cloakbrowser/
