@@ -12,3 +12,5 @@ shortify-app/version.json
 shortify-app/old/
 # uploaded by CloakBrowser release.py (scp), not via git
 cloakbrowser/
+# AI Desk page and installer are uploaded by scp, not via git
+ai-desk/
